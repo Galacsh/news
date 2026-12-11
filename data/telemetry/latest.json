@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-10T10:01:35.861786+00:00",
-  "date": "2026-12-10",
+  "timestamp": "2026-12-11T11:13:15.643052+00:00",
+  "date": "2026-12-11",
   "feeds_attempted": 48,
   "feeds_failed": 0,
-  "raw_articles_count": 2025,
+  "raw_articles_count": 1855,
   "filtered_count": 80,
-  "gemini_latency_ms": 177994.93,
+  "gemini_latency_ms": 185561.72,
   "gemini_fallback_used": true,
   "category_breakdown": {
     "정치": 8,
@@ -26,7 +26,7 @@
       "category": "정치",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 336.54,
+      "latency_ms": 327.23,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "category": "정치",
       "status": "success",
       "articles_count": 29,
-      "latency_ms": 610.37,
+      "latency_ms": 854.38,
       "error": null
     },
     {
@@ -44,16 +44,7 @@
       "category": "정치",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 1024.02,
-      "error": null
-    },
-    {
-      "outlet": "연합뉴스 - 정치",
-      "url": "https://www.yna.co.kr/rss/politics.xml",
-      "category": "정치",
-      "status": "success",
-      "articles_count": 120,
-      "latency_ms": 1087.34,
+      "latency_ms": 1014.56,
       "error": null
     },
     {
@@ -61,8 +52,8 @@
       "url": "https://www.hankyung.com/feed/economy",
       "category": "경제·금융",
       "status": "success",
-      "articles_count": 50,
-      "latency_ms": 69.6,
+      "articles_count": 0,
+      "latency_ms": 187.57,
       "error": null
     },
     {
@@ -71,7 +62,16 @@
       "category": "경제·금융",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 177.96,
+      "latency_ms": 185.74,
+      "error": null
+    },
+    {
+      "outlet": "연합뉴스 - 정치",
+      "url": "https://www.yna.co.kr/rss/politics.xml",
+      "category": "정치",
+      "status": "success",
+      "articles_count": 120,
+      "latency_ms": 1519.04,
       "error": null
     },
     {
@@ -80,7 +80,7 @@
       "category": "경제·금융",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 1012.16,
+      "latency_ms": 835.37,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "category": "경제·금융",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 611.06,
+      "latency_ms": 802.3,
       "error": null
     },
     {
@@ -98,7 +98,25 @@
       "category": "경제·금융",
       "status": "success",
       "articles_count": 29,
-      "latency_ms": 727.68,
+      "latency_ms": 830.68,
+      "error": null
+    },
+    {
+      "outlet": "MBN - 경제",
+      "url": "https://www.mbn.co.kr/rss/economy/",
+      "category": "경제·금융",
+      "status": "success",
+      "articles_count": 30,
+      "latency_ms": 963.84,
+      "error": null
+    },
+    {
+      "outlet": "한국경제 - 금융·증권",
+      "url": "https://www.hankyung.com/feed/finance",
+      "category": "산업·기업",
+      "status": "success",
+      "articles_count": 0,
+      "latency_ms": 25.28,
       "error": null
     },
     {
@@ -107,16 +125,7 @@
       "category": "산업·기업",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 968.12,
-      "error": null
-    },
-    {
-      "outlet": "한국경제 - 금융·증권",
-      "url": "https://www.hankyung.com/feed/finance",
-      "category": "산업·기업",
-      "status": "success",
-      "articles_count": 50,
-      "latency_ms": 36.95,
+      "latency_ms": 855.35,
       "error": null
     },
     {
@@ -125,7 +134,7 @@
       "category": "산업·기업",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 180.42,
+      "latency_ms": 176.58,
       "error": null
     },
     {
@@ -134,16 +143,7 @@
       "category": "사회",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 979.52,
-      "error": null
-    },
-    {
-      "outlet": "MBN - 정치",
-      "url": "https://www.mbn.co.kr/rss/politics/",
-      "category": "정치",
-      "status": "success",
-      "articles_count": 30,
-      "latency_ms": 8794.32,
+      "latency_ms": 979.19,
       "error": null
     },
     {
@@ -152,7 +152,16 @@
       "category": "사회",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 183.45,
+      "latency_ms": 367.22,
+      "error": null
+    },
+    {
+      "outlet": "MBN - 정치",
+      "url": "https://www.mbn.co.kr/rss/politics/",
+      "category": "정치",
+      "status": "success",
+      "articles_count": 30,
+      "latency_ms": 4584.85,
       "error": null
     },
     {
@@ -161,7 +170,7 @@
       "category": "사회",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 740.85,
+      "latency_ms": 547.34,
       "error": null
     },
     {
@@ -170,25 +179,7 @@
       "category": "사회",
       "status": "success",
       "articles_count": 29,
-      "latency_ms": 459.61,
-      "error": null
-    },
-    {
-      "outlet": "동아일보 - 정치",
-      "url": "https://rss.donga.com/politics.xml",
-      "category": "정치",
-      "status": "success",
-      "articles_count": 0,
-      "latency_ms": 10624.57,
-      "error": null
-    },
-    {
-      "outlet": "동아일보 - 경제",
-      "url": "https://rss.donga.com/economy.xml",
-      "category": "경제·금융",
-      "status": "success",
-      "articles_count": 0,
-      "latency_ms": 10445.45,
+      "latency_ms": 474.66,
       "error": null
     },
     {
@@ -197,7 +188,7 @@
       "category": "국제·글로벌",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 958.21,
+      "latency_ms": 974.84,
       "error": null
     },
     {
@@ -206,7 +197,7 @@
       "category": "사회",
       "status": "success",
       "articles_count": 21,
-      "latency_ms": 1157.42,
+      "latency_ms": 1362.25,
       "error": null
     },
     {
@@ -215,16 +206,7 @@
       "category": "국제·글로벌",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 185.23,
-      "error": null
-    },
-    {
-      "outlet": "SBS - 국제",
-      "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=08",
-      "category": "국제·글로벌",
-      "status": "success",
-      "articles_count": 29,
-      "latency_ms": 309.61,
+      "latency_ms": 175.41,
       "error": null
     },
     {
@@ -233,25 +215,16 @@
       "category": "국제·글로벌",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 633.34,
+      "latency_ms": 526.3,
       "error": null
     },
     {
-      "outlet": "MIT Tech Review - AI",
-      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "category": "AI·빅테크",
+      "outlet": "SBS - 국제",
+      "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=08",
+      "category": "국제·글로벌",
       "status": "success",
-      "articles_count": 10,
-      "latency_ms": 88.03,
-      "error": null
-    },
-    {
-      "outlet": "GeekNews - AI/개발",
-      "url": "https://news.hada.io/rss/news",
-      "category": "AI·빅테크",
-      "status": "success",
-      "articles_count": 20,
-      "latency_ms": 601.06,
+      "articles_count": 29,
+      "latency_ms": 700.95,
       "error": null
     },
     {
@@ -260,7 +233,34 @@
       "category": "AI·빅테크",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 1029.27,
+      "latency_ms": 891.42,
+      "error": null
+    },
+    {
+      "outlet": "MIT Tech Review - AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "category": "AI·빅테크",
+      "status": "success",
+      "articles_count": 10,
+      "latency_ms": 73.58,
+      "error": null
+    },
+    {
+      "outlet": "GeekNews - AI/개발",
+      "url": "https://news.hada.io/rss/news",
+      "category": "AI·빅테크",
+      "status": "success",
+      "articles_count": 20,
+      "latency_ms": 759.72,
+      "error": null
+    },
+    {
+      "outlet": "동아일보 - 정치",
+      "url": "https://rss.donga.com/politics.xml",
+      "category": "정치",
+      "status": "success",
+      "articles_count": 0,
+      "latency_ms": 10567.63,
       "error": null
     },
     {
@@ -269,7 +269,7 @@
       "category": "IT·통신",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 637.02,
+      "latency_ms": 582.47,
       "error": null
     },
     {
@@ -277,17 +277,17 @@
       "url": "https://www.hankyung.com/feed/it",
       "category": "IT·통신",
       "status": "success",
-      "articles_count": 50,
-      "latency_ms": 39.06,
+      "articles_count": 0,
+      "latency_ms": 34.54,
       "error": null
     },
     {
-      "outlet": "동아일보 - 사회",
-      "url": "https://rss.donga.com/national.xml",
-      "category": "사회",
+      "outlet": "동아일보 - 경제",
+      "url": "https://rss.donga.com/economy.xml",
+      "category": "경제·금융",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10414.93,
+      "latency_ms": 10410.97,
       "error": null
     },
     {
@@ -296,7 +296,7 @@
       "category": "IT·통신",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 172.01,
+      "latency_ms": 178.67,
       "error": null
     },
     {
@@ -305,7 +305,7 @@
       "category": "AI·빅테크",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 2626.72,
+      "latency_ms": 2788.04,
       "error": null
     },
     {
@@ -314,7 +314,7 @@
       "category": "문화·콘텐츠",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 1051.42,
+      "latency_ms": 1142.1,
       "error": null
     },
     {
@@ -323,7 +323,16 @@
       "category": "문화·콘텐츠",
       "status": "success",
       "articles_count": 50,
-      "latency_ms": 175.8,
+      "latency_ms": 492.55,
+      "error": null
+    },
+    {
+      "outlet": "동아일보 - 사회",
+      "url": "https://rss.donga.com/national.xml",
+      "category": "사회",
+      "status": "success",
+      "articles_count": 0,
+      "latency_ms": 10428.38,
       "error": null
     },
     {
@@ -332,7 +341,7 @@
       "category": "문화·콘텐츠",
       "status": "success",
       "articles_count": 29,
-      "latency_ms": 298.46,
+      "latency_ms": 835.66,
       "error": null
     },
     {
@@ -341,7 +350,7 @@
       "category": "문화·콘텐츠",
       "status": "success",
       "articles_count": 30,
-      "latency_ms": 525.53,
+      "latency_ms": 567.45,
       "error": null
     },
     {
@@ -350,16 +359,7 @@
       "category": "스포츠",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 967.02,
-      "error": null
-    },
-    {
-      "outlet": "동아일보 - 국제",
-      "url": "https://rss.donga.com/international.xml",
-      "category": "국제·글로벌",
-      "status": "success",
-      "articles_count": 0,
-      "latency_ms": 10405.96,
+      "latency_ms": 975.0,
       "error": null
     },
     {
@@ -368,7 +368,7 @@
       "category": "스포츠",
       "status": "success",
       "articles_count": 29,
-      "latency_ms": 621.61,
+      "latency_ms": 355.39,
       "error": null
     },
     {
@@ -377,25 +377,16 @@
       "category": "스포츠",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 33.22,
+      "latency_ms": 38.94,
       "error": null
     },
     {
-      "outlet": "MBN - 경제",
-      "url": "https://www.mbn.co.kr/rss/economy/",
-      "category": "경제·금융",
+      "outlet": "동아일보 - 국제",
+      "url": "https://rss.donga.com/international.xml",
+      "category": "국제·글로벌",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 21081.76,
-      "error": null
-    },
-    {
-      "outlet": "한국경제 - 라이프",
-      "url": "https://www.hankyung.com/feed/life",
-      "category": "라이프스타일",
-      "status": "success",
-      "articles_count": 50,
-      "latency_ms": 169.15,
+      "latency_ms": 10470.66,
       "error": null
     },
     {
@@ -404,7 +395,16 @@
       "category": "라이프스타일",
       "status": "success",
       "articles_count": 120,
-      "latency_ms": 969.92,
+      "latency_ms": 1050.17,
+      "error": null
+    },
+    {
+      "outlet": "한국경제 - 라이프",
+      "url": "https://www.hankyung.com/feed/life",
+      "category": "라이프스타일",
+      "status": "success",
+      "articles_count": 0,
+      "latency_ms": 46.24,
       "error": null
     },
     {
@@ -413,7 +413,7 @@
       "category": "IT·통신",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10421.61,
+      "latency_ms": 11491.81,
       "error": null
     },
     {
@@ -422,7 +422,7 @@
       "category": "문화·콘텐츠",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10408.61,
+      "latency_ms": 10400.87,
       "error": null
     },
     {
@@ -431,7 +431,7 @@
       "category": "스포츠",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10448.11,
+      "latency_ms": 10407.76,
       "error": null
     },
     {
@@ -440,7 +440,7 @@
       "category": "라이프스타일",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10410.26,
+      "latency_ms": 10402.11,
       "error": null
     },
     {
@@ -449,9 +449,9 @@
       "category": "라이프스타일",
       "status": "success",
       "articles_count": 0,
-      "latency_ms": 10441.65,
+      "latency_ms": 10404.26,
       "error": null
     }
   ],
-  "pipeline_latency_ms": 263298.68
+  "pipeline_latency_ms": 259272.63
 }
